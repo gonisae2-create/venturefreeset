@@ -3,66 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="theme-color" content="#111111" />
-  <title>글 목록 | VentureFreeSet</title>
-  <link rel="manifest" href="/pwa/manifest.json" />
-  <link rel="icon" href="/assets/icon-192.png" />
-  <link rel="stylesheet" href="/assets/style.css" />
+  <title>글 | VentureFreeSet</title>
+  <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
+
   <header class="top">
-    <a class="brand" href="/index.html">VentureFreeSet</a>
-    <nav class="nav">
-      <a href="/articles.html?cat=지원금">정부지원금</a>
-      <a href="/articles.html?cat=사업계획서">사업계획서</a>
-      <a href="/articles.html?cat=법인설립">법인설립</a>
-      <a href="/articles.html?cat=세무기초">세무기초</a>
-      <a href="/articles.html?cat=노코드AI">노코드/AI</a>
-      <a href="/articles.html?cat=실패사례">실패사례</a>
-    </nav>
+    <a class="brand" href="index.html">VentureFreeSet</a>
   </header>
 
   <main class="wrap">
-    <section class="hero compact">
-      <h1 id="pageTitle">전체 글</h1>
-      <div class="searchbox">
-        <input id="q" type="search" placeholder="검색" />
-        <button id="searchBtn" class="btn small">검색</button>
-      </div>
-      <p class="tiny muted" id="count"></p>
-    </section>
-
-    <section class="grid">
-      <div class="card wide">
-        <div id="list" class="list"></div>
-      </div>
-
-      <aside class="card">
-        <h2>인기 제휴</h2>
-        <ul class="muted">
-          <li><a class="link" href="https://example.com/affiliate-hosting" target="_blank" rel="noopener">호스팅</a></li>
-          <li><a class="link" href="https://example.com/affiliate-nocode" target="_blank" rel="noopener">노코드</a></li>
-          <li><a class="link" href="https://example.com/affiliate-course" target="_blank" rel="noopener">강의</a></li>
-        </ul>
-        <h2>광고</h2>
-        <div class="adbox">Ad placeholder</div>
-      </aside>
-    </section>
-
-    <section class="notice">
-      <p class="tiny muted">
-        본 사이트는 일반 정보 제공 목적이며, 개별 사안에 대한 법률자문이 아닙니다.
-      </p>
-    </section>
+    <article class="card">
+      <a href="articles.html" class="tiny muted">← 목록으로</a>
+      <h1 id="title"></h1>
+      <p class="tiny muted" id="meta"></p>
+      <div id="body"></div>
+    </article>
   </main>
 
-  <footer class="foot">
-    <a class="link" href="/terms.html">이용약관</a>
-    <a class="link" href="/privacy.html">개인정보처리방침</a>
-    <span class="tiny muted">© VentureFreeSet</span>
-  </footer>
+  <script src="assets/posts.js"></script>
+  <script src="assets/app.js"></script>
 
-  <script src="/assets/posts.js"></script>
-  <script src="/assets/app.js"></script>
 </body>
 </html>
